@@ -1,0 +1,474 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "%@ with a bead" : {
+
+    },
+    "%lld" : {
+
+    },
+    "%lld of %lld stars" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$lld of %2$lld stars"
+          }
+        }
+      }
+    },
+    "%lld stars" : {
+
+    },
+    "+1 hint" : {
+
+    },
+    "A fine piece" : {
+
+    },
+    "A gate is a door, not a goal. It unlocks when your next step makes its shape" : {
+
+    },
+    "A gate is a door, not a goal. The goal is still the kiln" : {
+
+    },
+    "A gate lets in only its own shape" : {
+
+    },
+    "A gate lets in only its own shape. Try to roll into this one" : {
+
+    },
+    "A slide of any length counts as one step and one turn" : {
+
+    },
+    "A wheel adds one more quarter turn" : {
+
+    },
+    "A wheel spins the letter one extra quarter. Roll onto it" : {
+
+    },
+    "Back" : {
+
+    },
+    "Beads" : {
+
+    },
+    "Beads %lld/%lld" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Beads %1$lld/%2$lld"
+          }
+        }
+      }
+    },
+    "Beads are the one thing you must collect on a board" : {
+
+    },
+    "Best %lld" : {
+
+    },
+    "Board %lld" : {
+
+    },
+    "Board %lld, locked" : {
+
+    },
+    "Board %lld, stars: %lld" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Board %1$lld, stars: %2$lld"
+          }
+        }
+      }
+    },
+    "Butter" : {
+
+    },
+    "C" : {
+
+    },
+    "Calmer screens without shaking or bursts" : {
+
+    },
+    "Clay board. The letter reads %@" : {
+
+    },
+    "Collect every bead before the kiln opens" : {
+
+    },
+    "Cplay" : {
+
+    },
+    "Daily board" : {
+
+    },
+    "Down" : {
+
+    },
+    "Dry clay" : {
+
+    },
+    "Dry clay crumbles behind you" : {
+
+    },
+    "Dry clay holds the letter only once. Roll onto it" : {
+
+    },
+    "Every dry tile is a one-way bridge, so cross it last" : {
+
+    },
+    "Every step turns the letter" : {
+
+    },
+    "Every step turns the letter a quarter turn. Roll right and watch it" : {
+
+    },
+    "Finish on the kiln. Its flame lights when your next step makes its shape" : {
+
+    },
+    "Fired to perfection" : {
+
+    },
+    "Fired today" : {
+
+    },
+    "Fired! Reach the kiln in its shape to finish a board" : {
+
+    },
+    "Gates are optional doors. Count your turns to arrive in their shape" : {
+
+    },
+    "Glaze is slippery. Roll onto it and see where you stop" : {
+
+    },
+    "Glaze slides you on without a turn" : {
+
+    },
+    "Glazes" : {
+
+    },
+    "Go back and pick another board." : {
+
+    },
+    "Got it" : {
+
+    },
+    "Got it: that was the only bead. Head round to the kiln" : {
+
+    },
+    "Haptics" : {
+
+    },
+    "Hint" : {
+
+    },
+    "Hint %lld" : {
+
+    },
+    "Hint, %lld left" : {
+
+    },
+    "Home" : {
+
+    },
+    "How to play" : {
+
+    },
+    "In use" : {
+
+    },
+    "It crumbled and is gone for good. Finish" : {
+
+    },
+    "It is wet now. Try to roll straight back" : {
+
+    },
+    "Lagoon" : {
+
+    },
+    "Leave the board" : {
+
+    },
+    "Left" : {
+
+    },
+    "Letter gates" : {
+
+    },
+    "Locked: the step would make n and the gate wants U. Go around it: roll down" : {
+
+    },
+    "Moss" : {
+
+    },
+    "Moves %lld" : {
+
+    },
+    "New on this board" : {
+
+    },
+    "New personal best" : {
+
+    },
+    "Next board" : {
+
+    },
+    "Next tip" : {
+
+    },
+    "Night kiln" : {
+
+    },
+    "No way back for one step. Carry on down, and the tile dries" : {
+
+    },
+    "No way to the kiln" : {
+
+    },
+    "Now roll off and watch the tile behind you" : {
+
+    },
+    "Now the kiln lets you in" : {
+
+    },
+    "Opens at %lld stars" : {
+
+    },
+    "Out of the kiln" : {
+
+    },
+    "Pause" : {
+
+    },
+    "Paused" : {
+
+    },
+    "Play" : {
+
+    },
+    "Play again" : {
+
+    },
+    "Plum" : {
+
+    },
+    "Potter's wheel" : {
+
+    },
+    "Potter's wheels" : {
+
+    },
+    "Previous tip" : {
+
+    },
+    "Reduce motion" : {
+
+    },
+    "Restart" : {
+
+    },
+    "Resume" : {
+
+    },
+    "Right" : {
+
+    },
+    "Roll down" : {
+
+    },
+    "Roll into the kiln" : {
+
+    },
+    "Roll left" : {
+
+    },
+    "Roll right" : {
+
+    },
+    "Roll right and keep an eye on the lock" : {
+
+    },
+    "Roll right and look at the tile you leave behind" : {
+
+    },
+    "Roll up" : {
+
+    },
+    "Settings" : {
+
+    },
+    "Shaping today's board" : {
+
+    },
+    "Shelves" : {
+
+    },
+    "Shut. Roll down to pick up the bead" : {
+
+    },
+    "Skip the lesson" : {
+
+    },
+    "Sound" : {
+
+    },
+    "Swipe or tap the arrows. Every step turns the letter a quarter turn" : {
+
+    },
+    "Take a step back and try another turn" : {
+
+    },
+    "Terracotta" : {
+
+    },
+    "That tile is still wet. Step somewhere else first" : {
+
+    },
+    "The kiln is shut until every bead is collected. Beads left: %lld" : {
+
+    },
+    "The kiln shows the shape it wants. One more step makes that shape: roll in" : {
+
+    },
+    "The kiln stays shut until every bead is collected. Try it" : {
+
+    },
+    "The kiln wants %@. Your next step makes %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "The kiln wants %1$@. Your next step makes %2$@"
+          }
+        }
+      }
+    },
+    "The letter and the kiln" : {
+
+    },
+    "The lock is open: your next step makes U. Roll into the gate" : {
+
+    },
+    "The tile you just left is wet: no stepping straight back" : {
+
+    },
+    "This board could not be opened" : {
+
+    },
+    "This board could not be read." : {
+
+    },
+    "This board has no kiln." : {
+
+    },
+    "This board has no starting tile." : {
+
+    },
+    "This gate wants %@. Your next step makes %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "This gate wants %1$@. Your next step makes %2$@"
+          }
+        }
+      }
+    },
+    "To the shelf" : {
+
+    },
+    "Two turns in a single step. Roll into the kiln" : {
+
+    },
+    "U" : {
+
+    },
+    "Undo" : {
+
+    },
+    "Up" : {
+
+    },
+    "Use" : {
+
+    },
+    "Use a wheel when you are one turn short of a shape" : {
+
+    },
+    "Version %@" : {
+
+    },
+    "Watch the replay" : {
+
+    },
+    "Wet glaze" : {
+
+    },
+    "Wet tiles" : {
+
+    },
+    "You can never step straight back, so think one move ahead" : {
+
+    },
+    "You slid all the way, yet the letter turned only once. Finish" : {
+
+    },
+    "Your stars and glazes stay on this device" : {
+
+    },
+    "Yours %lld" : {
+
+    },
+    "^[%lld day](inflect: true) in a row" : {
+
+    },
+    "^[%lld move](inflect: true), best is %lld" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "^[%1$lld move](inflect: true), best is %2$lld"
+          }
+        }
+      }
+    },
+    "clay tile" : {
+
+    },
+    "dry clay" : {
+
+    },
+    "edge" : {
+
+    },
+    "kiln for %@" : {
+
+    },
+    "locked gate for %@" : {
+
+    },
+    "n" : {
+
+    },
+    "potter's wheel" : {
+
+    },
+    "reversed C" : {
+
+    },
+    "unlocked gate for %@" : {
+
+    },
+    "wet glaze" : {
+
+    },
+    "wet tile" : {
+
+    }
+  },
+  "version" : "1.0"
+}

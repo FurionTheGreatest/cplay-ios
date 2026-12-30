@@ -1,0 +1,28 @@
+workflows:
+  ios-app-store:
+    name: Cplay App Store
+    instance_type: mac_mini_m2
+    max_build_duration: 30
+    integrations:
+      app_store_connect: codemagic
+    environment:
+      xcode: latest
+      ios_signing:
+        distribution_type: app_store
+        bundle_identifier: studio.claywheel.cplay
+      vars:
+        XCODE_PROJECT: Cplay.xcodeproj
+        XCODE_SCHEME: Cplay
+    scripts:
+      - name: Set up code signing
+        script: xcode-project use-profiles
+      - name: Build ipa
+        script: xcode-project build-ipa --project "$XCODE_PROJECT" --scheme "$XCODE_SCHEME"
+    artifacts:
+      - build/ios/ipa/*.ipa
+      - /tmp/xcodebuild_logs/*.log
+    publishing:
+      app_store_connect:
+        auth: integration
+        submit_to_testflight: false
+        submit_to_app_store: false

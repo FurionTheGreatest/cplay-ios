@@ -1,0 +1,39 @@
+included:
+  - Sources
+  - Tests
+  - UITests
+
+opt_in_rules:
+  - empty_count
+  - first_where
+  - force_unwrapping
+  - implicitly_unwrapped_optional
+  - unused_import
+
+line_length:
+  warning: 120
+  error: 160
+  ignores_urls: true
+
+file_length:
+  warning: 400
+  error: 700
+
+type_body_length:
+  warning: 250
+
+identifier_name:
+  excluded: [id, x, y, i, up, to]
+
+custom_rules:
+  no_comments:
+    name: "No comments"
+    regex: '(//|/\*)'
+    match_kinds:
+      - comment
+      - comment.mark
+      - comment.url
+      - doccomment
+      - doccomment.field
+    message: "Source carries no comments (see .claude/rules/swift-style.md)."
+    severity: error
